@@ -1,0 +1,13 @@
+{
+  "name": "Lakeshore Paper Co. (fictional)",
+  "opening_date": "2026-03-02",
+  "opening_capital": "10000.00",
+  "supplier_lead_times": {
+    "tiers": [
+      {"max_units": 200, "days": 1},
+      {"max_units": 2000, "days": 3},
+      {"max_units": 10000, "days": 6}
+    ],
+    "days_above_last_tier": 10
+  }
+}

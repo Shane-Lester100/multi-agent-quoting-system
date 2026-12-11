@@ -1,0 +1,21 @@
+item_name,category,unit_price,stocked,opening_stock,min_stock_level
+Letter copy paper,paper,0.03,yes,4000,1000
+A4 copy paper,paper,0.03,yes,1500,500
+White cardstock,paper,0.12,yes,900,250
+Colored cardstock,paper,0.14,yes,600,200
+Glossy photo paper,paper,0.22,yes,400,100
+Construction paper,paper,0.06,yes,1200,300
+Poster board,large format,0.85,yes,150,40
+Kraft paper roll,large format,6.50,yes,20,5
+Envelopes,office,0.04,yes,2000,500
+Sticky note pads,office,0.90,yes,120,30
+Linen resume paper,specialty,0.18,no,0,0
+Vellum sheets,specialty,0.30,no,0,0
+Banner paper roll,large format,14.00,no,0,0
+Paper plates,party,0.07,no,0,0
+Paper cups,party,0.06,no,0,0
+Napkins,party,0.02,no,0,0
+Tissue paper,party,0.05,no,0,0
+Washi tape,party,1.10,no,0,0
+Name badges,office,0.08,no,0,0
+Presentation folders,office,0.45,no,0,0

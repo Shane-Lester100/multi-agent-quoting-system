@@ -1,0 +1,9 @@
+request_id,request_date,job,order_size,event,request_text
+REQ-001,2026-03-03,science teacher,small,science fair,"Hi, I need 300 sheets of white cardstock and 200 sheets of construction paper in mixed colors for our science fair boards. Could they arrive by March 10, 2026? Thanks!"
+REQ-002,2026-03-04,office manager,medium,quarterly review,"Please quote 2,000 sheets of letter-size copy paper, 500 #10 envelopes and 50 presentation folders. We need everything by March 9, 2026 for our quarterly review."
+REQ-003,2026-03-05,event planner,large,gala,"For our spring gala I would like 400 sheets of glossy photo paper, 30 banner paper rolls and 250 helium balloons, delivered by March 20, 2026."
+REQ-004,2026-03-06,restaurant manager,medium,reception,"We are hosting a reception on Sunday and need 1,500 napkins, 600 paper plates and 600 paper cups delivered by March 8, 2026."
+REQ-005,2026-03-09,nonprofit director,small,fundraiser,"Could you send 250 sheets of colored cardstock and 20 rolls of washi tape for our fundraiser invitations? We need them by March 16, 2026."
+REQ-006,2026-03-10,marketing coordinator,large,product launch,"We are launching a new product line and need 3,000 sheets of A4 copy paper and 100 poster boards. Delivery by March 20, 2026 works for us."
+REQ-007,2026-03-11,school secretary,small,open house,"Our open house is tonight. Can we get 100 name badges and 40 sticky note pads today, March 11, 2026?"
+REQ-008,2026-03-12,photographer,small,portfolio review,"I would like 50 vellum sheets, 100 sheets of linen resume paper and 10 canvas prints for a portfolio review on March 19, 2026."
