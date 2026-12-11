@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local runs
+*.db
+*.sqlite3
+results*.csv
+
+# Secrets and OS files
+.env
+.env.*
+.DS_Store
