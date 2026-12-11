@@ -1,0 +1,177 @@
+{
+  "note": "Scripted model responses for the offline demo, keyed by request and task. They were written by hand in the shape of real model output; no model was called. Some are deliberately wrong (an unknown catalog name, prose around the JSON, a label outside the list, a wrong tool choice, a quote with the wrong total, a quote in markdown) to show the checks rejecting them.",
+  "responses": {
+    "REQ-001": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request",
+        "generate_quote"
+      ],
+      "route:order": [
+        "record_sale"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"white cardstock\", \"inventory_item_name\": \"White cardstock\", \"quantity\": 300}, {\"original_item_name\": \"construction paper in mixed colors\", \"inventory_item_name\": \"Construction paper\", \"quantity\": 200}], \"delivery_date\": \"2026-03-10\"}"
+      ],
+      "classify_mood": [
+        "happy"
+      ],
+      "classify_discount": [
+        "percentage"
+      ],
+      "write_quote": [
+        "Thank you for your science fair order! 300 sheets of white cardstock at $0.12 each come to $36.00, and 200 sheets of construction paper at $0.06 each come to $12.00, for $48.00. We have taken 10% off the whole order, so your total is $44.20. Everything will arrive by March 10, 2026.",
+        "Thank you for your science fair order! 300 sheets of white cardstock at $0.12 each come to $36.00, and 200 sheets of construction paper at $0.06 each come to $12.00, for $48.00. We have taken 10% off the whole order, so your total is $43.20. Everything will arrive by March 10, 2026. Good luck to your students!"
+      ]
+    },
+    "REQ-002": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request",
+        "generate_quote"
+      ],
+      "route:order": [
+        "purchase_stock",
+        "record_sale"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"letter-size copy paper\", \"inventory_item_name\": \"Letter copy paper\", \"quantity\": 2000}, {\"original_item_name\": \"#10 envelopes\", \"inventory_item_name\": \"Envelopes\", \"quantity\": 500}, {\"original_item_name\": \"presentation folders\", \"inventory_item_name\": \"Folders\", \"quantity\": 50}], \"delivery_date\": \"2026-03-09\"}",
+        "{\"item_list\": [{\"original_item_name\": \"letter-size copy paper\", \"inventory_item_name\": \"Letter copy paper\", \"quantity\": 2000}, {\"original_item_name\": \"#10 envelopes\", \"inventory_item_name\": \"Envelopes\", \"quantity\": 500}, {\"original_item_name\": \"presentation folders\", \"inventory_item_name\": \"Presentation folders\", \"quantity\": 50}], \"delivery_date\": \"2026-03-09\"}"
+      ],
+      "classify_mood": [
+        "anxious",
+        "stressed"
+      ],
+      "classify_discount": [
+        "rounded_total"
+      ],
+      "write_quote": [
+        "Thank you for your order for the quarterly review. 2,000 sheets of letter copy paper at $0.03 each ($60.00), 500 #10 envelopes at $0.04 each ($20.00) and 50 presentation folders at $0.45 each ($22.50) come to $102.50. We have rounded your total down to $100.00. Everything will be delivered by March 9, 2026."
+      ]
+    },
+    "REQ-003": {
+      "route:inventory": [
+        "get_inventory_summary"
+      ],
+      "route:quote": [
+        "parse_quote_request"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"glossy photo paper\", \"inventory_item_name\": \"Glossy photo paper\", \"quantity\": 400}, {\"original_item_name\": \"banner paper rolls\", \"inventory_item_name\": \"Banner paper roll\", \"quantity\": 30}, {\"original_item_name\": \"helium balloons\", \"inventory_item_name\": null, \"quantity\": 250}], \"delivery_date\": \"2026-03-20\"}"
+      ]
+    },
+    "REQ-004": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request"
+      ],
+      "route:order": [
+        "purchase_stock"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"napkins\", \"inventory_item_name\": \"Napkins\", \"quantity\": 1500}, {\"original_item_name\": \"paper plates\", \"inventory_item_name\": \"Paper plates\", \"quantity\": 600}, {\"original_item_name\": \"paper cups\", \"inventory_item_name\": \"Paper cups\", \"quantity\": 600}], \"delivery_date\": \"2026-03-08\"}"
+      ],
+      "classify_mood": [
+        "stressed"
+      ]
+    },
+    "REQ-005": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request",
+        "generate_quote"
+      ],
+      "route:order": [
+        "record_sale",
+        "purchase_stock",
+        "record_sale"
+      ],
+      "parse_request": [
+        "Here is the JSON you asked for:\n{\"item_list\": [{\"original_item_name\": \"colored cardstock\", \"inventory_item_name\": \"Colored cardstock\", \"quantity\": 250}, {\"original_item_name\": \"washi tape\", \"inventory_item_name\": \"Washi tape\", \"quantity\": 20}], \"delivery_date\": \"2026-03-16\"}",
+        "{\"item_list\": [{\"original_item_name\": \"colored cardstock\", \"inventory_item_name\": \"Colored cardstock\", \"quantity\": 250}, {\"original_item_name\": \"washi tape\", \"inventory_item_name\": \"Washi tape\", \"quantity\": 20}], \"delivery_date\": \"2026-03-16\"}"
+      ],
+      "classify_mood": [
+        "happy"
+      ],
+      "classify_discount": [
+        "item_level"
+      ],
+      "write_quote": [
+        "Thank you for planning your fundraiser with us. 250 sheets of colored cardstock at $0.14 each come to $35.00 and 20 rolls of washi tape at $1.10 each come to $22.00, for $57.00. We took 10% off the cardstock, your largest line, which brings your total to $53.50. Your order will arrive by March 16, 2026."
+      ]
+    },
+    "REQ-006": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request",
+        "generate_quote"
+      ],
+      "route:order": [
+        "purchase_stock",
+        "record_sale"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"A4 copy paper\", \"inventory_item_name\": \"A4 copy paper\", \"quantity\": 3000}, {\"original_item_name\": \"poster boards\", \"inventory_item_name\": \"Poster board\", \"quantity\": 100}], \"delivery_date\": \"2026-03-20\"}"
+      ],
+      "classify_mood": [
+        "neutral"
+      ],
+      "classify_discount": [
+        "none"
+      ],
+      "write_quote": [
+        "**Quote for your product launch**\n3,000 sheets of A4 copy paper at $0.03 each: $90.00\n100 poster boards at $0.85 each: $85.00\n**Total: $175.00**",
+        "Thank you for choosing us for your product launch. 3,000 sheets of A4 copy paper at $0.03 each come to $90.00 and 100 poster boards at $0.85 each come to $85.00. Your total is $175.00, and everything will be delivered by March 20, 2026."
+      ]
+    },
+    "REQ-007": {
+      "route:inventory": [
+        "get_inventory_summary",
+        "evaluate_inventory",
+        "evaluate_inventory"
+      ],
+      "route:quote": [
+        "parse_quote_request"
+      ],
+      "route:order": [
+        "purchase_stock"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"name badges\", \"inventory_item_name\": \"Name badges\", \"quantity\": 100}, {\"original_item_name\": \"sticky note pads\", \"inventory_item_name\": \"Sticky note pads\", \"quantity\": 40}], \"delivery_date\": \"2026-03-11\"}"
+      ],
+      "classify_mood": [
+        "stressed"
+      ]
+    },
+    "REQ-008": {
+      "route:inventory": [
+        "get_inventory_summary"
+      ],
+      "route:quote": [
+        "parse_quote_request"
+      ],
+      "parse_request": [
+        "{\"item_list\": [{\"original_item_name\": \"vellum sheets\", \"inventory_item_name\": \"Vellum sheets\", \"quantity\": 50}, {\"original_item_name\": \"linen resume paper\", \"inventory_item_name\": \"Linen resume paper\", \"quantity\": 100}, {\"original_item_name\": \"canvas prints\", \"inventory_item_name\": null, \"quantity\": 10}], \"delivery_date\": \"2026-03-19\"}"
+      ]
+    }
+  }
+}
